@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Area of triangle</h2>
+    <label>Enter base: </label>
+    <input id="b" type="number">
+    <br><br>
+
+    <label>Enter height: </label>
+    <input id="h" type="number">
+    <br><br>
+
+
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+
+            let base = parseInt(document.getElementById("b").value)
+            let height = parseInt(document.getElementById("h").value)
+
+            let area = (1/2)*base*height
+            console.log(area);
+            
+
+            document.getElementById("output").innerHTML = "area of triangle:" + area
+        }
+    </script>
+</body>
+
+</html>

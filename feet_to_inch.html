@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>feet to inch</h2>
+    <label>Enter feet: </label>
+    <input id="f" type="number">
+    <br><br>
+    <button onclick="getvalue()">convert</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+    
+            let feet = parseInt(document.getElementById("f").value)
+            let i = feet*12 
+            console.log(i)
+            document.getElementById("output").innerHTML = "feet to inch:" + i
+        }
+    </script>
+</body>
+</html>

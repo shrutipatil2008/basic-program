@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>Area of circle</h2>
+    <label>Enter radius: </label>
+    <input id="r" type="number">
+    <br><br>
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+    
+            let radius = parseInt(document.getElementById("r").value)
+            let area = 3.14*radius*radius
+        
+            document.getElementById("output").innerHTML = "area of circle:" + area
+        }
+    </script> 
+</body>
+</html>

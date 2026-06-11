@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>byte to bit</h2>
+    <label>Enter your byte: </label>
+    <input id="byte" type="number">
+    <br><br>
+    <button onclick="getvalue()">convert</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+            // byte to bit
+            let byte = parseInt(document.getElementById("byte").value)
+            let bit = byte * 8
+            console.log(bit)
+            document.getElementById("output").innerHTML = "byte to bit:" + bit
+
+            // bits to byte
+            // let bit = parseInt(document.getElementById("byte").value)
+            // let byte = bit / 8
+            // console.log(byte)
+            // document.getElementById("output").innerHTML = "bits to byte:" + byte
+        }
+    </script>
+</body>
+
+</html>

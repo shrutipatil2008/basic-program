@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Simple interest</h2>
+    <label for="">principle ammount:</label>
+    <input id="p" type="number">
+    <br><br>
+
+    <label for="">rate:</label>
+    <input id="r" type="number">
+    <br><br>
+
+    <label for="">time:</label>
+    <input id="t" type="number">
+    <br><br>
+
+    <button onclick="getvalue()">output</button>
+    <h2 id="output"></h2>
+
+    <script>
+        function getvalue() {
+            let p = parseInt(document.getElementById("p").value)
+            let r = parseInt(document.getElementById("r").value)
+            let t = parseInt(document.getElementById("t").value)
+
+
+            let simple_interest = (p*r*t)/100;
+            console.log(simple_interest)
+
+            document.getElementById("output").innerHTML = "Simple interest:" + simple_interest
+        }
+    </script>
+</body>
+</html>
